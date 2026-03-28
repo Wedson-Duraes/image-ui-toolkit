@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env
+
+output_png/
+output_icons/
+output_ico/
+
+input_imagens/
